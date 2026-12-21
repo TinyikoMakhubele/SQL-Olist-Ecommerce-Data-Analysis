@@ -10,16 +10,16 @@ CREATE TABLE orders_staging (
     order_estimated_delivery_date VARCHAR2(30)
 );
 
---count the number of records imported from the staging table to ensure the CSV import was sucessfull
+--counting the number of records imported from the staging table to ensure the CSV import was sucessfull
 SELECT COUNT(*)
 FROM orders_staging;
 
---display the first 10 records to inspect data from the table 
+--displaying  the first 10 records to inspect data from the table 
 SELECT *
 FROM orders_staging
 WHERE ROWNUM <= 10;
 
---count the available values in important timestamp columns
+--counting the available values in important timestamp columns
 SELECT
     COUNT(*) AS total_orders,
     COUNT(order_approved_at) AS approved_dates,
@@ -28,7 +28,7 @@ SELECT
     COUNT(order_estimated_delivery_date) AS estimated_delivery_dates
 FROM orders_staging;
 
---group orders by their current status and count how many have recorded customer delivery timestamp
+--grouping orders by their current status and count how many have recorded customer delivery timestamp
 SELECT
     order_status,
     COUNT(*) AS total_orders,
@@ -38,7 +38,7 @@ FROM orders_staging
 GROUP BY order_status
 ORDER BY total_orders DESC;
 
---Identify groups with unusual records:
+--Identifying  groups with unusual records:
 --1.orders marked with delievered with no timestamps 
 --2.orders marked as cancelled with timestamps 
 SELECT
@@ -56,7 +56,7 @@ WHERE
     (order_status = 'canceled'
      AND order_delivered_customer_date IS NOT NULL);
      
- /*classify completed orders into three delivery categories:
+ /*classifying  completed orders into three delivery categories:
 1. early: Actual delivery date is before the estimated date
 2. late: Actual delivery date is after the estimated date
 3. on Time: Actual delivery date matches the estimated date */   
@@ -96,7 +96,7 @@ GROUP BY
 
 ORDER BY total_orders DESC;
 
---calculate the average number of days between the estimated delivery date and the actual customer delivery date
+--calculating the average number of days between the estimated delivery date and the actual customer delivery date
 
 SELECT
     ROUND(
@@ -112,7 +112,7 @@ WHERE order_status = 'delivered'
       >
       TO_DATE(order_estimated_delivery_date, 'YYYY-MM-DD HH24:MI:SS');
       
---calculate the number of late orders and their average delay for each purchase month
+--calculating the number of late orders and their average delay for each purchase month
 SELECT
     TO_CHAR(
         TO_DATE(order_purchase_timestamp, 'YYYY-MM-DD HH24:MI:SS'),
@@ -145,7 +145,7 @@ GROUP BY TO_CHAR(
 ORDER BY purchase_month;
 
 
---calculate monthly delivered order volumes, late order volumes and late-delivery percentages
+--calculating monthly delivered order volumes, late order volumes and late-delivery percentages
 SELECT
     TO_CHAR(
         TO_DATE(order_purchase_timestamp, 'YYYY-MM-DD HH24:MI:SS'),
