@@ -26,6 +26,7 @@ The dataset contained 112,650 total records and 112,650 unique order-item combin
 No duplicate order-item combinations were identified using the combination of order ID and order item ID.
 
 ## 4. Financial Overview
+These values are in Brazilian reais (R$), the dataset's currency.
 
 | Metric | Value |
 |---|---:|
