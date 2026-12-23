@@ -35,7 +35,7 @@ No duplicate payment combinations were identified.
 Credit cards were the most frequently recorded payment method, accounting for 73.92% of payment records. Boleto was the second most popular method.
 
 ## 5. Payment Value Analysis
-
+These values are in Brazilian reais (R$), the dataset's currency.
 | Metric | Value |
 |---|---:|
 | Total payment value | R$16,008,872.12 |
