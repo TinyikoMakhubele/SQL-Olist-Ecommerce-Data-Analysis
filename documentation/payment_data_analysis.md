@@ -84,5 +84,3 @@ These records were retained in the staging table and flagged for further investi
 ## 10. Conclusion
 
 The payment analysis provides insight into customer payment preferences and transaction patterns. Credit cards are the dominant payment method, while instalment options provide additional payment flexibility.
-
-The identified data-quality anomalies should be investigated further to improve the reliability of payment reporting.
