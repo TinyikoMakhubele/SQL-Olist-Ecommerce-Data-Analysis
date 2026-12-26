@@ -41,7 +41,7 @@ The main objectives of this project are to:
 The following tools and technologies will be used throughout the project:
 
 - **Oracle SQL Developer** – SQL development and database management.
-- **Oracle Database 11g** – Relational database management.
+- **Oracle Database** – Relational database management.
 - **SQL and PL/SQL** – Data querying, manipulation and analysis.
 - **Git and GitHub** – Version control and project documentation.
 - **Microsoft Power BI** – Data visualisation and dashboard development.
