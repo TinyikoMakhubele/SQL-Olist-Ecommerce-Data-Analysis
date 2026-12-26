@@ -92,5 +92,3 @@ The analysis also uses only orders with recorded delivery dates and available cu
 The analysis shows a strong relationship between delivery performance and customer satisfaction in the Olist dataset. Orders delivered late received considerably lower average ratings and had a much higher proportion of negative customer sentiment.
 
 Improving delivery reliability and customer communication may therefore help Olist improve the overall customer experience.
-
-This project demonstrates the use of SQL for data profiling, data cleaning considerations, joins, aggregation, date calculations, conditional classification and business insight generation.
