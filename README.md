@@ -34,6 +34,30 @@ The report contains four pages:
 | Delivery & Customer Insights | Delivery performance, customer satisfaction and payment transaction distribution. |
 | SQL Validation  | Comparison of key Power BI calculations against the Oracle SQL analysis. |
 
+#### 1. Overview
+
+![Total Sales](powerbi/images/Total%20Sales.PNG)
+![Total Orders](powerbi/images/Total%20Orders.PNG)
+![Total Customers](powerbi/images/Total%20Customers.PNG)
+![Average Order Value](powerbi/images/Average%20Order%20Value.PNG)
+![Average Review Score](powerbi/images/Average%20Review%20Score.PNG)
+![Monthly Sales Trend](powerbi/images/Monthly%20Sales%20Trend.PNG)
+![Orders by Status](powerbi/images/Order%20By%20Status.PNG)
+![Sales by Customer State](powerbi/images/Sales%20by%20Customer%20State.PNG)
+
+#### 2. Sales & Product Analysis
+
+![Sales by Product Category](powerbi/images/Sales%20by%20Product%20Category.PNG)
+![Categories by Order Volume](powerbi/images/Product%20Categories%20by%20Order.PNG)
+![Categories by Average Product Price](powerbi/images/Categories%20by%20Average%20Product%20price.PNG)
+
+#### 3. Delivery & Customer Insights
+
+![Customer Satisfaction](powerbi/images/Customer%20Satisfaction.PNG)
+![Customer States by Order Volume](powerbi/images/Customer%20states%20by%20order%20volume.PNG)
+![Delivery Success Rate](powerbi/images/Delievery%20Success%20Rate.PNG)
+![Payment Transactions by Method](powerbi/images/Payment%20transaction%20by%20method.PNG)
+
 **Interactive Power BI Report:**  
 [Download Olist_Ecommerce_Analysis.pbix](powerbi/Olist_Ecommerce_Analysis.pbix)
 
