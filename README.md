@@ -32,7 +32,7 @@ The report contains four pages:
 | Overview | Executive summary of sales, orders, customers and overall business performance. |
 | Sales & Product Analysis | Sales performance by product category, order volume and average product prices. |
 | Delivery & Customer Insights | Delivery performance, customer satisfaction and payment transaction distribution. |
-| SQL Validation & Verification | Comparison of key Power BI calculations against the Oracle SQL analysis. |
+| SQL Validation  | Comparison of key Power BI calculations against the Oracle SQL analysis. |
 
 **Interactive Power BI Report:**  
 [Download Olist_Ecommerce_Analysis.pbix](powerbi/Olist_Ecommerce_Analysis.pbix)
