@@ -41,9 +41,6 @@ The report contains four pages:
 ![Total Customers](powerbi/images/Total%20Customers.PNG)
 ![Average Order Value](powerbi/images/Average%20Order%20Value.PNG)
 ![Average Review Score](powerbi/images/Average%20Review%20Score.PNG)
-![Monthly Sales Trend](powerbi/images/Monthly%20Sales%20Trend.PNG)
-![Orders by Status](powerbi/images/Order%20By%20Status.PNG)
-![Sales by Customer State](powerbi/images/Sales%20by%20Customer%20State.PNG)
 ![Delivery Success Rate](powerbi/images/Delievery%20Success%20Rate.PNG)
 
 
