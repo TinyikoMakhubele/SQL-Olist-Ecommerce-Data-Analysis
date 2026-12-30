@@ -44,7 +44,7 @@ The report contains four pages:
 ![Monthly Sales Trend](powerbi/images/Monthly%20Sales%20Trend.PNG)
 ![Orders by Status](powerbi/images/Order%20By%20Status.PNG)
 ![Sales by Customer State](powerbi/images/Sales%20by%20Customer%20State.PNG)
-
+![Delivery Success Rate](powerbi/images/Delievery%20Success%20Rate.PNG)
 #### 2. Sales & Product Analysis
 
 ![Sales by Product Category](powerbi/images/Sales%20by%20Product%20Category.PNG)
