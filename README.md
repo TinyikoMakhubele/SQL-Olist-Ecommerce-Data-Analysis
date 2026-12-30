@@ -45,6 +45,8 @@ The report contains four pages:
 ![Orders by Status](powerbi/images/Order%20By%20Status.PNG)
 ![Sales by Customer State](powerbi/images/Sales%20by%20Customer%20State.PNG)
 ![Delivery Success Rate](powerbi/images/Delievery%20Success%20Rate.PNG)
+
+
 #### 2. Sales & Product Analysis
 
 ![Sales by Product Category](powerbi/images/Sales%20by%20Product%20Category.PNG)
@@ -55,7 +57,6 @@ The report contains four pages:
 
 ![Customer Satisfaction](powerbi/images/Customer%20Satisfaction.PNG)
 ![Customer States by Order Volume](powerbi/images/Customer%20states%20by%20order%20volume.PNG)
-![Delivery Success Rate](powerbi/images/Delievery%20Success%20Rate.PNG)
 ![Payment Transactions by Method](powerbi/images/Payment%20transaction%20by%20method.PNG)
 
 **Interactive Power BI Report:**  
